@@ -1,11 +1,19 @@
+#begin-exclude-all
 *
 
-!.gitignore
-
+#begin-include-directories-on-first-level
 !/*/
+
+#begin-include-directories-on-second-level
 !/*/*/
 
+#begin-include-files-on-every-level
 !*.cook
 !*.md
 
+#begin-include-files-on-first-level
+!.gitignore
+
+#end-exclude-directories-on-first-level
 /.idea/
+
